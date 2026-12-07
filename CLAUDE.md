@@ -20,8 +20,8 @@ Then open `http://localhost:8000/`. Check changes at phone width as well as desk
 
 - `index.html` is the whole site. It's a single page with HTML and CSS inline and no scripts.
   The only external dependency is Google Fonts.
-- `profile.jpg` is the headshot shown as the gold-ringed circle in the hero. It is only 260×322, so it is capped at
-  260px wide. Swap in a larger photo before showing it bigger.
+- `profile.jpg` is the headshot shown as the gold-ringed circle beside the name in the hero. It is only 260×322, so
+  swap in a larger photo before showing it much bigger.
 - `Endo_Curriculum_Vitae_MM_DD_YYYY.pdf` are dated copies of the CV. Older ones stay in the repo because links
   elsewhere may point to them. When adding a new CV, update **both** CV links in `index.html` (header nav and footer
   nav) to the new filename.
