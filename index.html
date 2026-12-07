@@ -537,12 +537,13 @@
                         </h3>
                         <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #b9b4a9">
                             In the infinite-width limit, ReLU pushes the correlation between any two inputs toward 1 as
-                            depth grows. erf and tanh settle at a fixed point below 1 instead. To test this, I built real
-                            networks 21 layers deep at widths 6, 36 and 216. The narrow ones were noisy, but as the width
-                            grew, the curves smoothed out and moved toward the infinite-width prediction.
+                            depth grows. erf and tanh settle at a fixed point below 1 instead. To test this, I built
+                            real networks 21 layers deep at widths 6, 36 and 216, with each curve averaged over 30 runs.
+                            The narrow ones were noisy, but as the width grew, the curves smoothed out and moved toward
+                            the infinite-width prediction.
                         </p>
                         <p style="margin: 0; font-size: 14px; color: #a39e93">
-                            With Prof. Alexander Cloninger · PyTorch, NumPy · Gaussian processes, theoretical ML
+                            With Prof. Alexander Cloninger · NumPy, SciPy, Matplotlib · Gaussian processes, theoretical ML
                         </p>
                         <div style="display: flex; flex-wrap: wrap; gap: 20px; font-size: 14px; font-weight: 500">
                             <a
@@ -742,10 +743,10 @@
                             Hallucination
                         </p>
                         <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #e8e4da">
-                            When a language model hedges with words like “might” or “probably”, is its answer more likely
-                            to be wrong? I wrote a proposal to test this by looking at hedging words and sentence
-                            structure. Everything above is about catching a model being wrong, and this is where I want to
-                            take it next.
+                            When a language model hedges with words like “might” or “probably”, is its answer more
+                            likely to be wrong? I wrote a proposal to test this by looking at hedging words and sentence
+                            structure. I also want to know how much of a model’s benchmark score is noise. Everything
+                            above is about catching a model being wrong, and this is where I want to take it next.
                         </p>
                     </div>
                     <div
