@@ -18,9 +18,10 @@ Then open `http://localhost:8000/`. Check changes at phone width as well as desk
 
 ## Structure
 
-- `index.html` is the whole site. It's a single page with HTML, CSS and JS all inline and no external scripts.
+- `index.html` is the whole site. It's a single page with HTML and CSS inline and no scripts.
   The only external dependency is Google Fonts.
-- `profile.jpg` is the headshot used in the hero.
+- `profile.jpg` is the headshot shown as the gold-ringed circle in the hero. It is only 260×322, so it is capped at
+  260px wide. Swap in a larger photo before showing it bigger.
 - `Endo_Curriculum_Vitae_MM_DD_YYYY.pdf` are dated copies of the CV. Older ones stay in the repo because links
   elsewhere may point to them. When adding a new CV, update **both** CV links in `index.html` (header nav and footer
   nav) to the new filename.
@@ -49,12 +50,3 @@ Several cards link to other repos that GitHub Pages serves as project sites unde
   the result, body text, collaborators/tools line, links, and a `figure` with gold corner brackets holding an SVG
   sketch.
 - Copy is plain, first-person and specific. Headlines state the finding rather than the topic.
-
-## Hero animation (the only JS)
-
-The `<script>` at the bottom draws exact fractional Brownian motion samples (H = 0.7) into the hero SVG. It
-Cholesky-factors the fBm covariance once, then samples paths as `L·z`. The shaded band is ±2·t^H, and segments
-outside it (after `HERO_T_MIN`) are redrawn in the highlight color with a dot at the worst escape. Six fixed
-`<path>` slots (`hero-p0..5`, `hero-h0..5`, `hero-m0..5`) are rotated every 3.5 s, oldest to newest by opacity.
-The animation is skipped under `prefers-reduced-motion`. The script uses ES5 style (`var`, function expressions),
-so keep to that.
